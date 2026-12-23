@@ -1,0 +1,1 @@
+# BitCore-16Bit-Embedded-Number-System-Converter
